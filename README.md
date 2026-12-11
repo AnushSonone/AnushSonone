@@ -21,7 +21,7 @@ i like poking at the messy parts of products & infrastructure!
 
 ### 𓆝 experience! (where i've been)
 
-- **[tesla](https://www.tesla.com/fremont-factory)**, swe intern on the fx (factory execution system) team: distributed systems & infra for factory software
+- **[tesla](https://www.tesla.com/fremont-factory)**, swe intern: distributed infra for fx (factory execution system)
 - **[pwc](https://www.pwc.com/)**, ai engineering intern: schema-locked llm extraction, 15+ hrs/week saved
 - **[visa](https://www.visa.com/en-us/solutions/visa-protect/issuers)**, swe intern: risk onboarding, 3 months to 3 days
 - **[profluento ai](https://profluento.dev)**, co-founder & cto: raised $100k, shipped lead scoring
