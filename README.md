@@ -17,9 +17,7 @@ hi, i'm anush!<br>
 
 <p align="center">𓆝 𓆟 𓆞 𓆝</p>
 
-i like poking at the messy parts of products, infrastructure, and everyday systems people depend on, then figuring out fixes with data, some ml, and a bit of ai.
-
-i also love eating like a bear, lifting, and massive brownies. the works.
+i like poking at the messy parts of products & infrastructure!
 
 ### 𓆝 experience! (where i've been)
 
