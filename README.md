@@ -5,7 +5,7 @@ hi, i'm anush!<br>
 </h1>
 
 <p align="center">
-  cs @ ut austin &nbsp;·&nbsp; ai engineering intern @ pwc
+  cs @ ut austin &nbsp;·&nbsp; incoming infra @ tesla
 </p>
 
 <p align="center">
@@ -23,16 +23,15 @@ i also love eating like a bear, lifting, and massive brownies. the works.
 
 ### 𓆝 experience! (where i've been)
 
+- **[tesla](https://www.tesla.com/fremont-factory)**, incoming swe intern on the fx (factory execution system) team: distributed systems & infra for factory software
 - **[pwc](https://www.pwc.com/)**, ai engineering intern: schema-locked llm extraction, 15+ hrs/week saved
 - **[visa](https://www.visa.com/en-us/solutions/visa-protect/issuers)**, swe intern: risk onboarding, 3 months to 3 days
-- **[afterquery (yc w25)](https://www.afterquery.com/)**, ai engineering intern: +18% manus browser-agent accuracy
 - **[profluento ai](https://profluento.dev)**, co-founder & cto: raised $100k, shipped lead scoring
-- **[cdk global](https://fortellis.io/)**, swe intern: iam super admin across 44k+ dealerships
 
 ### 𓆟 what i'm working on! (currently)
 
 - diving deeper into distributed systems, raft, replication, and fault tolerant infra
-- llm extraction on azure at pwc: service bus fan-out, idempotent workers, and citation-checked fields
+- getting ready for tesla: go, event-driven architecture, and concurrency
 - building agents and evaluation harnesses that hold up outside the demo
 
 ### 𓆞 what i've built! (and tinkering with)
