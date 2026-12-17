@@ -5,7 +5,7 @@ hi, i'm anush!<br>
 </h1>
 
 <p align="center">
-  cs @ ut austin &nbsp;·&nbsp; infra @ tesla
+  cs @ ut austin &nbsp;·&nbsp; incoming @ google &nbsp;·&nbsp; infra @ tesla
 </p>
 
 <p align="center">
@@ -21,6 +21,7 @@ i like poking at the messy parts of products & infrastructure!
 
 ### 𓆝 experience! (where i've been)
 
+- **[google](https://cloud.google.com/blog/topics/google-cloud-next/welcome-to-google-cloud-next26)**, incoming swe intern: agent & mcp infra on gcp cloud control platform
 - **[tesla](https://www.tesla.com/fremont-factory)**, swe intern: distributed infra for fx (factory execution system)
 - **[pwc](https://www.pwc.com/)**, ai engineering intern: schema-locked llm extraction, 15+ hrs/week saved
 - **[visa](https://www.visa.com/en-us/solutions/visa-protect/issuers)**, swe intern: risk onboarding, 3 months to 3 days
